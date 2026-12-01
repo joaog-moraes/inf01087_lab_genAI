@@ -88,12 +88,12 @@ O código lê os 5 números num laço. Esse laço possui verificações que veri
 O código é completo e possui verificações que eu não pedi explicitamente no prompt. Pode-se concluir que o Claude gerou um código superior ao que pedi no prompt.\
 
 **Prompt alterado:**\
-Linguagem de programação: C\
-Nível de expertise: Sênior\
-Comentários: Comente em cada parte do código que seja complicada, para que até um júnior entenda
-Entrada: 5 números inteiros\
-Saída: o maior deles e a quantidade de números que se repetem\
-Verificações: o programa deve verificar se todas as entradas são números inteiros, se não, faça um laço que só termina quando todas as entradas são números inteiros.\
+*Linguagem de programação:* C\
+*Nível de expertise:* Sênior\
+*Comentários:* Comente em cada parte do código que seja complicada, para que até um júnior entenda
+*Entrada:* 5 números inteiros\
+*Saída:* o maior deles e a quantidade de números que se repetem\
+*Verificações:* o programa deve verificar se todas as entradas são números inteiros, se não, faça um laço que só termina quando todas as entradas são números inteiros.\
 
 ```
 /*
