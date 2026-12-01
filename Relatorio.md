@@ -284,7 +284,7 @@ Sim, o assistente foi fiel e fez exatamente o que pedi no prompt\
 **3:**\
 Não compreendi completamente, ele inclui diversas bibliotecas que eu não conheço e conceitos em C que eu ainda não aprendi\
 **4:**\
-O primeiro eu verifiquei olhando o código, já que eu conheço o conteúdo. Já o segundo, eu só conseguiria verificar se eu rodasse o código no compilador\
+O primeiro eu verifiquei olhando o código, já que eu conheço o conteúdo. Já o segundo, eu só conseguiria verificar se eu rodasse o código no compilador
 
 
 
