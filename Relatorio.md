@@ -9,7 +9,7 @@
 
 # Parte 2:
 **Problema escolhido: P vs NP**
-Primeiro eu pedi uma explicação breve sobre o problema, depois contextualizei o prompt, com contexto, publico alvo, tema e formato. 
+Primeiro eu pedi uma explicação breve sobre o problema, depois contextualizei o prompt, com contexto, publico alvo, tema e formato.\
 As respostas se diferem principalmente no âmbito da personalização e no direcionamento do conteúdo. Ou seja, o primeiro é muito genérico e não atende nenhum público específico, já o segundo possui um alto grau de personalização, embora não sirva para todas as pessoas.
 
 # Parte 3:
