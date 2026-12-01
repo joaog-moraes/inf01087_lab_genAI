@@ -5,7 +5,7 @@
 **Nome:** *Claude*\
 **Data:** *01/12/2026*\
 **Versão:** *Paga (Claude Pro)*\
-**Link para a conversa:** *https://claude.ai/share/0905e6a7-2841-4455-8e28-cb317f5f63f0*\
+**Link para a conversa:** https://claude.ai/share/0905e6a7-2841-4455-8e28-cb317f5f63f0\
 
 # Parte 2:
 **Problema escolhido: P vs NP**\
