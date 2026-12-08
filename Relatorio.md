@@ -5,12 +5,19 @@
 **Nome:** *Claude*\
 **Data:** *01/12/2026*\
 **Versão:** *Paga (Claude Pro)*\
-**Link para a conversa:** https://claude.ai/share/0905e6a7-2841-4455-8e28-cb317f5f63f0\
+**Link para a conversa:** https://claude.ai/share/0905e6a7-2841-4455-8e28-cb317f5f63f0
 
 # Parte 2:
-**Problema escolhido: P vs NP**\
-Primeiro eu pedi uma explicação breve sobre o problema, depois contextualizei o prompt, com contexto, publico alvo, tema e formato.\
-As respostas se diferem principalmente no âmbito da personalização e no direcionamento do conteúdo. Ou seja, o primeiro é muito genérico e não atende nenhum público específico, já o segundo possui um alto grau de personalização, embora não sirva para todas as pessoas.
+**Problema escolhido: P vs NP**
+
+**Prompt simples:**\
+*Explique brevemente o conceito de P vs NP*
+
+**Prompt elaborado:**\
+*Contexto: Uma turma de calouros da ciência da computação no final do primeiro semestre.  A turma já teve uma introdução aos conceitos de pensamento computacional, como problemas computaveis e complexidade de algoritmos. Publico-alvo: esta turma. Tema: uma introdução ao problema P vs NP. Formato: um texto breve que deve caber em no máximo uma página A4, com pelo menos 1 titulo principal e 1 desenvolvimento e uma conclusao, que deve sintetizar o conteudo de maneira clara.*
+
+**Comparação:**\
+As respostas diferem principalmente na personalização e no direcionamento do conteúdo. A primeira é genérica e não é voltada a nenhum público específico. A segunda tem um alto grau de personalização para o público que defini, embora por isso não sirva para todas as pessoas.
 
 # Parte 3:
 **Prompt:**\
@@ -82,19 +89,20 @@ int main(void) {
 }
 ```
 **Explicação:**\
-O código lê os 5 números num laço. Esse laço possui verificações que verificam se o caractere foi válido. Depois há um laço que verifica qual deles é o maior. Após isso, um laço verifica se o valor já apareceu antes. Depois o código conta quantas vezes o valor aparece no vetor. No final, imprime quantas vezes o numero aparece e imprime se há números iguais, se sim, indica a quantiade de numeros iguais.\
+O código lê os 5 números num laço. Em cada leitura, ele confere se o `scanf` conseguiu ler um número inteiro; se não, descarta o que foi digitado e pede de novo. Depois há um laço que verifica qual deles é o maior. Após isso, para cada valor, um laço verifica se ele já apareceu antes, e depois o código conta quantas vezes ele aparece no vetor. No final, imprime quantas vezes cada número repetido aparece e a quantidade total de números iguais, ou avisa que não há números iguais.
 
-**Analise:**\
-O código é completo e possui verificações que eu não pedi explicitamente no prompt. Pode-se concluir que o Claude gerou um código superior ao que pedi no prompt.\
+**Análise:**\
+O código é completo e possui verificações que eu não pedi explicitamente no prompt. A lógica é simples e usa só coisas que eu já conheço. Porém, a verificação não é perfeita: se eu digitar "12abc", ele aceita como 12.
 
 **Prompt alterado:**\
 *Linguagem de programação:* C\
-*Nível de expertise:* Sênior\
-*Comentários:* Comente em cada parte do código que seja complicada, para que até um júnior entenda
+*Nível de expertise:* Sênior (o código pode ser avançado)\
+*Comentários:* Comente em cada parte do código que seja complicada, para que até um júnior entenda\
 *Entrada:* 5 números inteiros\
 *Saída:* o maior deles e a quantidade de números que se repetem\
-*Verificações:* o programa deve verificar se todas as entradas são números inteiros, se não, faça um laço que só termina quando todas as entradas são números inteiros.\
+*Verificações:* o programa deve verificar se todas as entradas são números inteiros, se não, faça um laço que só termina quando todas as entradas são números inteiros.
 
+**Código:**
 ```
 /*
  * maior_repetidos.c
@@ -278,13 +286,16 @@ int main(void)
 }
 ```
 **1:**\
-As respostas diferem principalmente na complexidade do código\
+As respostas diferem principalmente na complexidade do código. O segundo é bem maior, dividido em funções e usa bibliotecas que o primeiro não usa. Além disso, eles contam os números iguais de jeitos diferentes: com a entrada 3 3 7 7 1, o primeiro diz 4 e o segundo diz 2.
+
 **2:**\
-Sim, o assistente foi fiel e fez exatamente o que pedi no prompt\
+Em parte. Ele fez o que pedi na linguagem, nos comentários e nas verificações. Mas meu prompt não deixava claro o que era "quantidade de números que se repetem", então ele escolheu uma interpretação diferente da do primeiro código.
+
 **3:**\
-Não compreendi completamente, ele inclui diversas bibliotecas que eu não conheço e conceitos em C que eu ainda não aprendi\
+Não compreendi completamente, ele inclui diversas bibliotecas que eu não conheço e conceitos em C que eu ainda não aprendi.
+
 **4:**\
-O primeiro eu verifiquei olhando o código, já que eu conheço o conteúdo. Já o segundo, eu só conseguiria verificar se eu rodasse o código no compilador
+O primeiro eu verifiquei olhando o código, já que eu conheço o conteúdo. Depois compilei os dois e testei com algumas entradas, e foi assim que vi a diferença na contagem. Também testei digitando "12abc": o primeiro aceitou como 12 e o segundo pediu de novo. Mesmo assim, não tenho certeza que o segundo está certo em todos os casos, já que não entendi tudo.
 
 
 
